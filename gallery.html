@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Browse photos of the rooms, restaurant, pool and rooftop terrace at Harbour Lights Hotel, and watch a short video tour.">
+  <title>Photo Gallery and Video | Harbour Lights Hotel</title>
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html"><img src="images/logo.svg" alt="" width="44" height="44"><span>Harbour Lights <small>Hotel</small></span></a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav"><span class="bars" aria-hidden="true"></span><span>Menu</span></button>
+      <nav id="primary-nav" class="site-nav" aria-label="Main">
+        <ul><li><a href="index.html">Home</a></li><li><a href="rooms.html">Rooms</a></li><li><a href="facilities.html">Facilities</a></li><li><a href="gallery.html" aria-current="page">Gallery</a></li><li><a href="reviews.html">Reviews</a></li><li><a href="about.html">About</a></li><li><a href="contact.html">Contact</a></li></ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-banner">
+      <div class="container">
+        <p class="eyebrow">Photo gallery</p>
+        <h1>See the hotel</h1>
+        <p>Select any photo to see a larger version. Use the arrow keys to move between photos.</p>
+      </div>
+    </section>
+    <section class="section" aria-labelledby="photos-title">
+      <div class="container">
+        <h2 id="photos-title" class="sr-only">Hotel photos</h2>
+        <ul class="gallery">
+          <li><a href="images/hotel-building-full.jpg" data-lightbox data-caption="Hotel building at dusk (illustration)"><img src="images/hotel-building-480.jpg" width="480" height="440" alt="Illustration of the Harbour Lights Hotel building at dusk with timber and stone walls, lit windows and a gold name sign above the entrance" loading="lazy" decoding="async"><span class="cap">Hotel building at dusk (illustration)</span></a></li>
+          <li><a href="images/room-deluxe-full.jpg" data-lightbox data-caption="Deluxe Queen Room"><img src="images/room-deluxe-480.jpg" width="480" height="270" alt="Deluxe Queen Room with two white-linen queen beds, a terracotta padded headboard wall and an armchair seating area by the window" loading="lazy" decoding="async"><span class="cap">Deluxe Queen Room</span></a></li>
+          <li><a href="images/room-suite-full.jpg" data-lightbox data-caption="Suite Room"><img src="images/room-suite-480.jpg" width="480" height="360" alt="Suite Room with a king bed, a grey feature wall, a small seating area by the window and an open door to a second room" loading="lazy" decoding="async"><span class="cap">Suite Room</span></a></li>
+          <li><a href="images/room-family-full.jpg" data-lightbox data-caption="Family Room"><img src="images/room-family-480.jpg" width="480" height="321" alt="Family Room lounge with comfortable sofas, a wall-mounted TV, a fireplace, a chandelier and tall windows" loading="lazy" decoding="async"><span class="cap">Family Room</span></a></li>
+          <li><a href="images/room-accessible-full.jpg" data-lightbox data-caption="Accessible Room"><img src="images/room-accessible-480.jpg" width="480" height="270" alt="Accessible Room with a wide bed, a desk with a tea and coffee station, a TV and clear open floor space" loading="lazy" decoding="async"><span class="cap">Accessible Room</span></a></li>
+          <li><a href="images/restaurant-full.jpg" data-lightbox data-caption="Harbour Table restaurant"><img src="images/restaurant-480.jpg" width="480" height="272" alt="Long hotel restaurant with elegant ring-shaped chandeliers, teal dining chairs and rows of set tables" loading="lazy" decoding="async"><span class="cap">Harbour Table restaurant</span></a></li>
+          <li><a href="images/pool-full.jpg" data-lightbox data-caption="Pool and sun deck"><img src="images/pool-480.jpg" width="480" height="360" alt="Outdoor swimming pool and a smaller plunge pool surrounded by a stone deck with sun loungers" loading="lazy" decoding="async"><span class="cap">Pool and sun deck</span></a></li>
+          <li><a href="images/rooftop-full.jpg" data-lightbox data-caption="Rooftop terrace"><img src="images/rooftop-480.jpg" width="480" height="314" alt="Rooftop terrace at dusk with a timber deck, planted garden beds, a candlelit dining table and city views" loading="lazy" decoding="async"><span class="cap">Rooftop terrace</span></a></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section section-alt" aria-labelledby="video-title">
+      <div class="container split">
+        <div>
+          <p class="eyebrow">Video</p>
+          <h2 id="video-title">A 15-second tour</h2>
+          <p>Take a quick look around the hotel, from the front entrance to the rooftop terrace.</p>
+          <details class="transcript">
+            <summary>Read the video description</summary>
+            <p>The video has no sound. It shows six scenes in order: the hotel building at dusk with its gold name sign, a Deluxe Queen Room, a Suite Room, the restaurant, the pool and sun deck, and the rooftop terrace.</p>
+          </details>
+        </div>
+        <div class="video-box">
+          <video controls preload="metadata" poster="images/video-poster.jpg" width="800" height="450">
+            <source src="media/hotel-tour.mp4" type="video/mp4">
+            <p>Your browser cannot play this video. <a href="media/hotel-tour.mp4">Download the video</a>.</p>
+          </video>
+        </div>
+      </div>
+    </section>
+
+    <dialog id="lightbox" class="lightbox" aria-labelledby="lb-caption">
+      <figure>
+        <img src="images/rooftop-full.jpg" alt="" width="1070" height="700">
+        <figcaption id="lb-caption"></figcaption>
+      </figure>
+      <div class="lb-controls">
+        <button type="button" class="lb-btn" id="lb-prev">&larr; Previous</button>
+        <span class="lb-count" aria-live="polite"></span>
+        <button type="button" class="lb-btn" id="lb-next">Next &rarr;</button>
+        <button type="button" class="lb-btn" id="lb-close">Close</button>
+      </div>
+    </dialog>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <section aria-labelledby="f-about">
+          <h2 id="f-about">Harbour Lights Hotel</h2>
+          <p>12 Harbour Street, Sydney NSW 2000<br>Australia</p>
+          <p>Harbour Lights Hotel is a fictional business created for a university web development assignment.</p>
+        </section>
+        <nav aria-labelledby="f-links">
+          <h2 id="f-links">Explore</h2>
+          <ul class="footer-links">
+            <li><a href="rooms.html">Rooms and rates</a></li>
+            <li><a href="facilities.html">Dining, pool and rooftop</a></li>
+            <li><a href="gallery.html">Photo gallery</a></li>
+            <li><a href="reviews.html">Guest reviews</a></li>
+            <li><a href="about.html">About us</a></li>
+            <li><a href="contact.html">Reserve a room</a></li>
+            <li><a href="privacy.html">Privacy and accessibility</a></li>
+          </ul>
+        </nav>
+        <section aria-labelledby="f-contact">
+          <h2 id="f-contact">Contact us</h2>
+          <ul class="footer-links">
+            <li>Email: <a href="mailto:reservations@harbourlightshotel.example">reservations@harbourlightshotel.example</a></li>
+            <li>Phone: <a href="tel:+61290000000">+61 2 9000 0000</a></li>
+            <li>Front desk open 24 hours</li>
+          </ul>
+          <ul class="social" aria-label="Social media">
+            <li><a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer">Facebook<span class="sr-only"> (opens in a new tab)</span></a></li>
+            <li><a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer">Instagram<span class="sr-only"> (opens in a new tab)</span></a></li>
+            <li><a href="https://www.tripadvisor.com.au/" target="_blank" rel="noopener noreferrer">Tripadvisor<span class="sr-only"> (opens in a new tab)</span></a></li>
+          </ul>
+        </section>
+      </div>
+      <p class="footer-bottom">&copy; 2026 Harbour Lights Hotel. Student project for ICT726 Web Development. No real bookings are taken and no personal data is collected.</p>
+    </div>
+  </footer>
+  <script src="js/main.js" defer></script>
+</body>
+</html>

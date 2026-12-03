@@ -1,0 +1,78 @@
+/* ==========================================================
+   Harbour Lights Hotel - responsive stylesheet
+   Mobile-first: style.css is written for phones. These min-width
+   queries add layouts for larger screens.
+   Breakpoints: 600 (large phone), 768 (tablet), 1000 (laptop menu),
+   1024 (laptop), 1280 (wide desktop)
+   ========================================================== */
+
+@media (min-width: 600px) {
+  h1 { font-size: 2.6rem; }
+  h2 { font-size: 1.95rem; }
+  .hero h1 { font-size: 3.3rem; }
+  .highlights ul { grid-template-columns: repeat(4, 1fr); }
+  .gallery { grid-template-columns: repeat(3, 1fr); }
+  .grid-2 { grid-template-columns: repeat(2, 1fr); }
+  .grid-4 { grid-template-columns: repeat(2, 1fr); }
+  .values { grid-template-columns: repeat(2, 1fr); }
+  .included { grid-template-columns: repeat(3, 1fr); }
+}
+
+@media (min-width: 768px) {
+  .grid-3 { grid-template-columns: repeat(2, 1fr); }
+  .split { grid-template-columns: 1fr 1fr; gap: 3rem; }
+  .room { grid-template-columns: 1.05fr 1fr; }
+  .room:nth-of-type(even) .room-photo { order: 2; }
+  .story { column-count: 2; }
+  .footer-grid { grid-template-columns: 1.4fr 1fr 1.2fr; }
+  .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 0 1.2rem; }
+  .contact-layout { display: grid; grid-template-columns: 1.7fr 1fr; gap: 2rem; align-items: start; }
+  .mosaic { grid-template-columns: 1.6fr 1fr; grid-template-rows: 1fr 1fr; }
+  .mosaic .tile:first-child { grid-row: span 2; min-height: 460px; }
+  .feature { grid-template-columns: 1fr 1fr; gap: 3rem; }
+  .feature:nth-of-type(even) img { order: 2; }
+  .hero-grid { grid-template-columns: 1.1fr 0.9fr; gap: 3rem; }
+  .hero-badge { left: -52px; bottom: -26px; }
+}
+
+@media (min-width: 1000px) {
+  /* full horizontal navigation */
+  .nav-toggle, .js .nav-toggle { display: none; }
+  .site-nav, .js .site-nav { display: block; width: auto; }
+  .site-nav ul { flex-direction: row; padding: 0; gap: 0.2rem; }
+  .site-nav a { padding: 0.55rem 0.8rem; }
+  .header-inner { flex-wrap: nowrap; }
+}
+
+@media (min-width: 1024px) {
+  .grid-3 { grid-template-columns: repeat(3, 1fr); }
+  .grid-4 { grid-template-columns: repeat(4, 1fr); }
+  .values { grid-template-columns: repeat(4, 1fr); }
+  .section { padding: 4.8rem 0; }
+  .hero-grid { padding: 4.5rem 0 5rem; }
+  .room-body { padding: 2.3rem; }
+}
+
+@media (min-width: 1280px) {
+  body { font-size: 1.125rem; }
+  .gallery { gap: 1.4rem; }
+}
+
+/* Very small phones */
+@media (max-width: 380px) {
+  .hero h1 { font-size: 2.2rem; }
+  .highlights ul { grid-template-columns: 1fr; }
+  .btn { width: 100%; text-align: center; }
+  .hero-actions { flex-direction: column; }
+  .hero-badge { left: 0; }
+}
+
+/* Print: clean black-on-white pages */
+@media print {
+  .site-header, .site-footer, .hero-actions, .cta-band, .skip-link { display: none; }
+  body { background: #fff; color: #000; }
+}
+
+@media (min-width: 768px) {
+  .stats { grid-template-columns: repeat(4, 1fr); }
+}

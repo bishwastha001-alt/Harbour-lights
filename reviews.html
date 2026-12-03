@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Read sample guest reviews of Harbour Lights Hotel and filter them by star rating.">
+  <title>Guest Reviews | Harbour Lights Hotel</title>
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html"><img src="images/logo.svg" alt="" width="44" height="44"><span>Harbour Lights <small>Hotel</small></span></a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav"><span class="bars" aria-hidden="true"></span><span>Menu</span></button>
+      <nav id="primary-nav" class="site-nav" aria-label="Main">
+        <ul><li><a href="index.html">Home</a></li><li><a href="rooms.html">Rooms</a></li><li><a href="facilities.html">Facilities</a></li><li><a href="gallery.html">Gallery</a></li><li><a href="reviews.html" aria-current="page">Reviews</a></li><li><a href="about.html">About</a></li><li><a href="contact.html">Contact</a></li></ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-banner">
+      <div class="container">
+        <p class="eyebrow">Guest reviews</p>
+        <h1>What our guests say</h1>
+        <p>Sample reviews written for this prototype to show how the page will look.</p>
+      </div>
+    </section>
+    <section class="section" aria-labelledby="rev-h">
+      <div class="container">
+        <h2 id="rev-h" class="sr-only">Guest reviews</h2>
+        <div class="score-box">
+          <strong>4.7</strong>
+          <span class="stars" aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+          <p class="who">Average rating from the sample reviews below (out of 5)</p>
+        </div>
+        <div class="filter-bar" role="group" aria-label="Filter reviews by rating">
+          <button type="button" class="chip" data-filter="all" aria-pressed="true">All reviews</button>
+          <button type="button" class="chip" data-filter="5" aria-pressed="false">5 stars</button>
+          <button type="button" class="chip" data-filter="4" aria-pressed="false">4 stars</button>
+        </div>
+        <p id="review-status" class="sr-only" role="status">Showing 6 reviews.</p>
+        <div class="grid grid-2">
+        <article class="review" data-rating="5">
+          <p class="stars"><span class="sr-only">5 out of 5 stars</span><span aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</span></p>
+          <h3>A perfect weekend</h3>
+          <p>The rooftop at sunset was the highlight. Check-in took two minutes and the breakfast was excellent.</p>
+          <p class="who">Sample guest, Melbourne</p>
+        </article>
+        <article class="review" data-rating="5">
+          <p class="stars"><span class="sr-only">5 out of 5 stars</span><span aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</span></p>
+          <h3>Great for families</h3>
+          <p>Our children loved the pool and the big family room. Staff were patient and friendly.</p>
+          <p class="who">Sample guest, Brisbane</p>
+        </article>
+        <article class="review" data-rating="4">
+          <p class="stars"><span class="sr-only">4 out of 5 stars</span><span aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9734;</span></p>
+          <h3>Comfortable and central</h3>
+          <p>Quiet room, comfortable beds and a short walk to the ferry. A little more choice at breakfast would be nice.</p>
+          <p class="who">Sample guest, Auckland</p>
+        </article>
+        <article class="review" data-rating="5">
+          <p class="stars"><span class="sr-only">5 out of 5 stars</span><span aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</span></p>
+          <h3>Accessible and welcoming</h3>
+          <p>The accessible room was spacious with a roll-in shower and everything within reach. Thank you to the team.</p>
+          <p class="who">Sample guest, Perth</p>
+        </article>
+        <article class="review" data-rating="4">
+          <p class="stars"><span class="sr-only">4 out of 5 stars</span><span aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9734;</span></p>
+          <h3>Lovely dining room</h3>
+          <p>Dinner in the restaurant was beautiful and the service was warm. The lift was busy at breakfast time but staff handled it well.</p>
+          <p class="who">Sample guest, Wellington</p>
+        </article>
+        <article class="review" data-rating="5">
+          <p class="stars"><span class="sr-only">5 out of 5 stars</span><span aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</span></p>
+          <h3>Will stay again</h3>
+          <p>Clean, calm and excellent value. Easy to book and the front desk helped us find a late dinner.</p>
+          <p class="who">Sample guest, Canberra</p>
+        </article>
+        </div>
+        <p class="mt note">These reviews are sample content written for the prototype. They are not from real guests.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <section aria-labelledby="f-about">
+          <h2 id="f-about">Harbour Lights Hotel</h2>
+          <p>12 Harbour Street, Sydney NSW 2000<br>Australia</p>
+          <p>Harbour Lights Hotel is a fictional business created for a university web development assignment.</p>
+        </section>
+        <nav aria-labelledby="f-links">
+          <h2 id="f-links">Explore</h2>
+          <ul class="footer-links">
+            <li><a href="rooms.html">Rooms and rates</a></li>
+            <li><a href="facilities.html">Dining, pool and rooftop</a></li>
+            <li><a href="gallery.html">Photo gallery</a></li>
+            <li><a href="reviews.html">Guest reviews</a></li>
+            <li><a href="about.html">About us</a></li>
+            <li><a href="contact.html">Reserve a room</a></li>
+            <li><a href="privacy.html">Privacy and accessibility</a></li>
+          </ul>
+        </nav>
+        <section aria-labelledby="f-contact">
+          <h2 id="f-contact">Contact us</h2>
+          <ul class="footer-links">
+            <li>Email: <a href="mailto:reservations@harbourlightshotel.example">reservations@harbourlightshotel.example</a></li>
+            <li>Phone: <a href="tel:+61290000000">+61 2 9000 0000</a></li>
+            <li>Front desk open 24 hours</li>
+          </ul>
+          <ul class="social" aria-label="Social media">
+            <li><a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer">Facebook<span class="sr-only"> (opens in a new tab)</span></a></li>
+            <li><a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer">Instagram<span class="sr-only"> (opens in a new tab)</span></a></li>
+            <li><a href="https://www.tripadvisor.com.au/" target="_blank" rel="noopener noreferrer">Tripadvisor<span class="sr-only"> (opens in a new tab)</span></a></li>
+          </ul>
+        </section>
+      </div>
+      <p class="footer-bottom">&copy; 2026 Harbour Lights Hotel. Student project for ICT726 Web Development. No real bookings are taken and no personal data is collected.</p>
+    </div>
+  </footer>
+  <script src="js/main.js" defer></script>
+</body>
+</html>

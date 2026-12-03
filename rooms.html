@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Compare the Deluxe Queen Room, Suite Room, Family Room and Accessible Room at Harbour Lights Hotel in Sydney.">
+  <title>Rooms and Rates | Harbour Lights Hotel</title>
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html"><img src="images/logo.svg" alt="" width="44" height="44"><span>Harbour Lights <small>Hotel</small></span></a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav"><span class="bars" aria-hidden="true"></span><span>Menu</span></button>
+      <nav id="primary-nav" class="site-nav" aria-label="Main">
+        <ul><li><a href="index.html">Home</a></li><li><a href="rooms.html" aria-current="page">Rooms</a></li><li><a href="facilities.html">Facilities</a></li><li><a href="gallery.html">Gallery</a></li><li><a href="reviews.html">Reviews</a></li><li><a href="about.html">About</a></li><li><a href="contact.html">Contact</a></li></ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-banner">
+      <div class="container">
+        <p class="eyebrow">Rooms and rates</p>
+        <h1>Choose your room</h1>
+        <p>Four room types, each with free Wi-Fi, fresh linen and access to our pool and rooftop terrace.</p>
+      </div>
+    </section>
+    <section class="section" aria-labelledby="rooms-h">
+      <div class="container">
+        <h2 id="rooms-h">Our rooms</h2>
+        <div class="picker" role="group" aria-label="Choose a room type">
+          <button type="button" class="chip" data-room-filter="all" aria-pressed="true">All rooms</button>
+          <button type="button" class="chip" data-room-filter="deluxe" aria-pressed="false">Deluxe Queen</button>
+          <button type="button" class="chip" data-room-filter="suite" aria-pressed="false">Suite</button>
+          <button type="button" class="chip" data-room-filter="family" aria-pressed="false">Family</button>
+          <button type="button" class="chip" data-room-filter="accessible" aria-pressed="false">Accessible</button>
+        </div>
+        <p id="room-status" class="sr-only" role="status">Showing 4 room types.</p>
+      <article class="room" id="deluxe" data-room="deluxe" aria-labelledby="deluxe-title">
+        <div class="room-photo"><img src="images/room-deluxe-800.jpg" srcset="images/room-deluxe-480.jpg 480w, images/room-deluxe-800.jpg 800w, images/room-deluxe-full.jpg 843w" sizes="(min-width: 768px) 55vw, 100vw" width="800" height="450" alt="Deluxe Queen Room with two white-linen queen beds, a terracotta padded headboard wall and an armchair seating area by the window" loading="lazy" decoding="async"></div>
+        <div class="room-body">
+          <h2 id="deluxe-title">Deluxe Queen Room</h2>
+          <ul class="room-meta"><li>32 m²</li><li>Sleeps 4</li><li>Two queen beds</li><li>City view</li></ul>
+          <p>A warm, spacious room with two queen beds, a terracotta feature wall and a comfortable seating nook by the window.</p>
+          <ul class="tick-list"><li>Premium linen and blackout curtains</li><li>Armchairs and a lamp table by the window</li><li>Tea and coffee making facilities</li><li>Rain shower and premium toiletries</li><li>Free high-speed Wi-Fi</li></ul>
+          <p class="price">From $189 <small>per night, AUD, including taxes</small></p>
+          <a class="btn" href="contact.html?room=deluxe#reservation">Enquire about this room<span class="sr-only">: Deluxe Queen Room</span></a>
+        </div>
+      </article>
+      <article class="room" id="suite" data-room="suite" aria-labelledby="suite-title">
+        <div class="room-photo"><img src="images/room-suite-800.jpg" srcset="images/room-suite-480.jpg 480w, images/room-suite-800.jpg 800w, images/room-suite-full.jpg 843w" sizes="(min-width: 768px) 55vw, 100vw" width="800" height="601" alt="Suite Room with a king bed, a grey feature wall, a small seating area by the window and an open door to a second room" loading="lazy" decoding="async"></div>
+        <div class="room-body">
+          <h2 id="suite-title">Suite Room</h2>
+          <ul class="room-meta"><li>45 m²</li><li>Sleeps 3</li><li>King bed + sofa bed</li><li>City skyline view</li></ul>
+          <p>A calm, elegant suite with a king bed, a separate second room, a seating area and a view over the city.</p>
+          <ul class="tick-list"><li>Separate second room and sitting area</li><li>Work desk and bedside reading lamps</li><li>Bath and walk-in shower</li><li>Espresso machine</li><li>Free breakfast for two</li></ul>
+          <p class="price">From $289 <small>per night, AUD, including taxes</small></p>
+          <a class="btn" href="contact.html?room=suite#reservation">Enquire about this room<span class="sr-only">: Suite Room</span></a>
+        </div>
+      </article>
+      <article class="room" id="family" data-room="family" aria-labelledby="family-title">
+        <div class="room-photo"><img src="images/room-family-800.jpg" srcset="images/room-family-480.jpg 480w, images/room-family-800.jpg 800w, images/room-family-full.jpg 841w" sizes="(min-width: 768px) 55vw, 100vw" width="800" height="536" alt="Family Room lounge with comfortable sofas, a wall-mounted TV, a fireplace, a chandelier and tall windows" loading="lazy" decoding="async"></div>
+        <div class="room-body">
+          <h2 id="family-title">Family Room</h2>
+          <ul class="room-meta"><li>62 m²</li><li>Sleeps 5</li><li>Lounge + sleeping areas</li><li>Garden view</li></ul>
+          <p>Our largest room, with a generous lounge, a fireplace and tall windows, made for families and small groups.</p>
+          <ul class="tick-list"><li>Spacious lounge with sofas and a large TV</li><li>Cosy fireplace and tall windows</li><li>Kids' amenity pack and night light</li><li>Connecting rooms available</li><li>Free breakfast for children under 12</li></ul>
+          <p class="price">From $329 <small>per night, AUD, including taxes</small></p>
+          <a class="btn" href="contact.html?room=family#reservation">Enquire about this room<span class="sr-only">: Family Room</span></a>
+        </div>
+      </article>
+      <article class="room" id="accessible" data-room="accessible" aria-labelledby="accessible-title">
+        <div class="room-photo"><img src="images/room-accessible-800.jpg" srcset="images/room-accessible-480.jpg 480w, images/room-accessible-800.jpg 800w, images/room-accessible-full.jpg 843w" sizes="(min-width: 768px) 55vw, 100vw" width="800" height="450" alt="Accessible Room with a wide bed, a desk with a tea and coffee station, a TV and clear open floor space" loading="lazy" decoding="async"></div>
+        <div class="room-body">
+          <h2 id="accessible-title">Accessible Room</h2>
+          <ul class="room-meta"><li>30 m²</li><li>Sleeps 2</li><li>Large bed</li><li>City view</li></ul>
+          <p>A step-free room with space to move around easily, designed for wheelchair users and guests with limited mobility.</p>
+          <ul class="tick-list"><li>Wide doorways and clear turning space</li><li>Roll-in shower with grab rails and seat</li><li>Desk and tea and coffee station</li><li>Lowered switches and wardrobe rail</li><li>Visual fire alarm and door alert</li></ul>
+          <p class="price">From $199 <small>per night, AUD, including taxes</small></p>
+          <a class="btn" href="contact.html?room=accessible#reservation">Enquire about this room<span class="sr-only">: Accessible Room</span></a>
+        </div>
+      </article>
+
+        <div class="table-wrap" role="region" aria-labelledby="cmp-cap" tabindex="0">
+          <table>
+            <caption id="cmp-cap">Room comparison</caption>
+            <thead><tr><th scope="col">Room</th><th scope="col">Size</th><th scope="col">Guests</th><th scope="col">Beds</th><th scope="col">View</th><th scope="col">From (per night)</th></tr></thead>
+            <tbody><tr><th scope="row">Deluxe Queen Room</th><td>32 m²</td><td>4</td><td>Two queen beds</td><td>City view</td><td>$189</td></tr><tr><th scope="row">Suite Room</th><td>45 m²</td><td>3</td><td>King bed + sofa bed</td><td>City skyline view</td><td>$289</td></tr><tr><th scope="row">Family Room</th><td>62 m²</td><td>5</td><td>Lounge + sleeping areas</td><td>Garden view</td><td>$329</td></tr><tr><th scope="row">Accessible Room</th><td>30 m²</td><td>2</td><td>Large bed</td><td>City view</td><td>$199</td></tr></tbody>
+          </table>
+        </div>
+        <p class="mt note">Rates are samples for this prototype. Breakfast is free for all guests. Free cancellation up to 48 hours before arrival.</p>
+      </div>
+    </section>
+
+    <section class="section section-alt" aria-labelledby="inc-title">
+      <div class="container">
+        <h2 id="inc-title">Included in every room</h2>
+        <ul class="included">
+          <li>Free high-speed Wi-Fi</li><li>Free breakfast</li><li>Air-conditioning</li><li>Smart TV</li><li>Tea and coffee</li><li>Daily housekeeping</li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <section aria-labelledby="f-about">
+          <h2 id="f-about">Harbour Lights Hotel</h2>
+          <p>12 Harbour Street, Sydney NSW 2000<br>Australia</p>
+          <p>Harbour Lights Hotel is a fictional business created for a university web development assignment.</p>
+        </section>
+        <nav aria-labelledby="f-links">
+          <h2 id="f-links">Explore</h2>
+          <ul class="footer-links">
+            <li><a href="rooms.html">Rooms and rates</a></li>
+            <li><a href="facilities.html">Dining, pool and rooftop</a></li>
+            <li><a href="gallery.html">Photo gallery</a></li>
+            <li><a href="reviews.html">Guest reviews</a></li>
+            <li><a href="about.html">About us</a></li>
+            <li><a href="contact.html">Reserve a room</a></li>
+            <li><a href="privacy.html">Privacy and accessibility</a></li>
+          </ul>
+        </nav>
+        <section aria-labelledby="f-contact">
+          <h2 id="f-contact">Contact us</h2>
+          <ul class="footer-links">
+            <li>Email: <a href="mailto:reservations@harbourlightshotel.example">reservations@harbourlightshotel.example</a></li>
+            <li>Phone: <a href="tel:+61290000000">+61 2 9000 0000</a></li>
+            <li>Front desk open 24 hours</li>
+          </ul>
+          <ul class="social" aria-label="Social media">
+            <li><a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer">Facebook<span class="sr-only"> (opens in a new tab)</span></a></li>
+            <li><a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer">Instagram<span class="sr-only"> (opens in a new tab)</span></a></li>
+            <li><a href="https://www.tripadvisor.com.au/" target="_blank" rel="noopener noreferrer">Tripadvisor<span class="sr-only"> (opens in a new tab)</span></a></li>
+          </ul>
+        </section>
+      </div>
+      <p class="footer-bottom">&copy; 2026 Harbour Lights Hotel. Student project for ICT726 Web Development. No real bookings are taken and no personal data is collected.</p>
+    </div>
+  </footer>
+  <script src="js/main.js" defer></script>
+</body>
+</html>
